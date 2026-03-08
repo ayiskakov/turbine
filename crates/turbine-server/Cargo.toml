@@ -1,0 +1,17 @@
+[package]
+name = "turbine-server"
+version = "0.1.0"
+edition = "2024"
+
+[dependencies]
+turbine-core = { path = "../turbine-core" }
+
+axum = { version = "0.8", features = ["ws", "macros"] }
+tokio = { version = "1", features = ["rt-multi-thread", "macros", "signal"] }
+serde = { version = "1", features = ["derive"] }
+serde_json = "1"
+bytes = "1"
+futures-util = "0.3"
+jsonwebtoken = "10"
+async-trait = "0.1"
+async-nats = "0.46.0"

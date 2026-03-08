@@ -1,0 +1,6 @@
+[workspace]
+members = [
+    "crates/turbine-core",
+    "crates/turbine-server",
+]
+resolver = "2"
